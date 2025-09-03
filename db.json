@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "12345"
+    },
+    {
+      "id": "21a5",
+      "username": "Sridhar",
+      "password": "1234567890"
+    }
+  ],
+  "ppfHistory": [
+    {
+      "id": "3623",
+      "amount": "150000",
+      "years": "15",
+      "maturity": "419694.54"
+    }
+  ]
+}
